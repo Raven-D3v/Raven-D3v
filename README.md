@@ -1,4 +1,4 @@
-<p align="center">
+ <p align="center">
   <img src="https://github.com/Raven-D3v/ProjectData/blob/cfd1a96f7061a82591aa32b261e3a49bfe2e120d/6109140179248857812.jpg" alt="Banner"/>
 </p>
 
@@ -7,8 +7,8 @@
 <h3 align="center">"Project Raven"</h3>
 
 <p align="center">
-⚙️ <strong>Data & Automation Solutions Builder</strong><br/>
-🔗 System Integration • Data Systems • Process Automation
+  🧩 <strong>Business Analysis & Solutions Builder</strong><br/>
+  Business Analysis • Data Analytics • Process Automation • System Integration
 </p>
 
 ---
@@ -17,28 +17,31 @@
   <tr>
     <td width="70%">
 
-## 🚀 What I Do  
+## 🚀 What I Do
 
-I design and build **data-driven systems** that help teams eliminate manual work, improve decision-making, and scale operations.
+I analyze business processes and build **data-driven solutions** that help organizations improve operations, reduce manual work, and make better decisions.
 
-Instead of just dashboards or scripts, I focus on:
-- 🔗 **System Integration** — connecting tools into one seamless workflow  
-- ⚙️ **Process Automation** — reducing repetitive manual tasks  
-- 📊 **Data Systems** — turning raw data into actionable insights  
+My work connects two key areas:
 
-> 💡 I build solutions, not just features.
+- 🧩 **Business Analysis** — understanding problems, mapping processes, and identifying improvement opportunities.
+- ⚙️ **Automation & Integration** — connecting systems and automating repetitive workflows.
+- 📊 **Data Analytics** — transforming operational data into actionable insights.
+- 🔗 **Solution Design** — translating business needs into practical systems and solutions.
+
+> 💡 Understand the problem. Design the solution. Build systems that work.
 
 ---
 
-## 🧠 Core Value I Provide  
-- Transform messy, manual workflows into **automated systems**
-- Build **dashboards with real operational impact** (not just visuals)
-- Design **MVP systems** that can scale into full solutions
-- Bridge the gap between **data, automation, and real business use**
+## 🧠 My Approach
 
-  </td>
-    
-  <td align="center" width="30%">
+- Understand how the business operates.
+- Identify process gaps and inefficiencies.
+- Define requirements and improvement opportunities.
+- Design practical solutions and system workflows.
+- Use data and automation to improve business operations.
+
+    </td>
+    <td align="center" width="30%">
       <img src="https://github.com/Raven-D3v/ProjectData/blob/1f0d39cb115a8f0fa829e2ce013d0070c52ee1f2/PrRaven-portrait.png.jpg" width="300"/>
     </td>
   </tr>
@@ -46,9 +49,62 @@ Instead of just dashboards or scripts, I focus on:
 
 ---
 
-## ⚙️ Featured Projects 
-Here are selected systems I’ve built focused on automation, data, and real-world workflows:
-  <table>
+## 📁 Portfolios
+
+Explore my work through two specialized portfolios:
+
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center">
+
+### 🧩 Business Analysis Portfolio
+
+**Understanding Business. Improving Processes.**
+
+- Business Process Analysis
+- BPMN & Process Mapping
+- Requirements Analysis
+- Root Cause Analysis
+- Solution Design
+- Enterprise Architecture
+
+<br/>
+
+<a href="https://github.com/Raven-D3v/BA-Raven">
+  <img src="https://img.shields.io/badge/Explore-Business_Analysis-813cb9?style=for-the-badge"/>
+</a>
+
+    </td>
+    <td width="50%" valign="top" align="center">
+
+### ⚙️ Automation & Data Analytics
+
+**Building Systems. Transforming Data.**
+
+- Data Analytics & Dashboards
+- Workflow Automation
+- System Integration
+- API & Process Automation
+- Internal Tools & MVP Systems
+- Data Management Solutions
+
+<br/>
+
+<a href="https://github.com/Raven-D3v/data-analytics-portfolio">
+  <img src="https://img.shields.io/badge/Explore-Automation_&_Data-813cb9?style=for-the-badge"/>
+</a>
+
+    </td>
+  </tr>
+</table>
+
+---
+
+## ⚙️ Featured Projects
+
+Selected projects demonstrating my experience in business solutions, system integration, data, and automation.
+
+<table>
   <thead>
     <tr>
       <th align="center">Project</th>
@@ -65,7 +121,7 @@ Here are selected systems I’ve built focused on automation, data, and real-wor
         </a>
       </td>
       <td>
-        OneTapSOS: An AI-powered SMS emergency alert system that enables students to quickly and discreetly report robbery, assault, and harassment. Features one-tap alerts, Python NLP classification, and a Django dashboard with real-time analytics and geospatial mapping for responders.
+        An AI-powered SMS emergency alert system featuring one-tap reporting, Python NLP classification, and a Django dashboard with real-time analytics and geospatial mapping.
       </td>
       <td align="center">
         <a href="https://www.notion.so/OneTapSOS-2ac6fb0378b68067af69fa8b0375baf3?source=copy_link">
@@ -73,7 +129,7 @@ Here are selected systems I’ve built focused on automation, data, and real-wor
         </a>
       </td>
     </tr>
-       <!-- SENTINEL -->
+    <!-- SENTINEL -->
     <tr>
       <td align="center">
         <a href="https://github.com/Raven-D3v/data-analytics-portfolio/blob/4e1132cfa99aec01e2b599b4ee7a191eb5c8583d/Project/Automation/Sentinel/README.md">
@@ -81,25 +137,27 @@ Here are selected systems I’ve built focused on automation, data, and real-wor
         </a>
       </td>
       <td>
-        A production-ready license renewal automation system that connects Google Sheets, Google Calendar, Apps Script, n8n, and Gmail to automatically monitor license expiry dates, trigger internal renewal alerts before expiration, and monitor workflow health.
+        A license renewal automation system integrating Google Sheets, Google Calendar, Apps Script, n8n, and Gmail to monitor expiry dates and trigger renewal alerts.
       </td>
       <td align="center">
         <a href="https://github.com/Raven-D3v/data-analytics-portfolio/blob/4e1132cfa99aec01e2b599b4ee7a191eb5c8583d/Project/Automation/Sentinel/README.md">
-          <img src="https://github.com/Raven-D3v/data-analytics-portfolio/blob/94b3239edf70ed3b4723e66be9860ba32960f657/Project/Automation/Sentinel/src/SENTI_Email.png" height="300"/>
+          <img src="https://github.com/Raven-D3v/data-analytics-portfolio/blob/94b3239edf70ed3b4723e66be9860ba32960f657/Project/Automation/Sentinel/src/SENTI_Email.png" height="200"/>
         </a>
       </td>
     </tr>
-     <!--EventSync-->
+    <!-- EventSync -->
     <tr>
       <td align="center">
         <a href="https://github.com/Raven-D3v/data-analytics-portfolio/blob/367f2938fca5c50f2be8632b78b30fe0b60eb7a1/Project/Automation/EventSync/README.md">
           <strong>EventSync</strong>
         </a>
       </td>
-      <td>A system integration architecture that connects Google Sheets, Apps Script, and n8n into a unified event management system. Handles registration, payment workflows, email automation, and real-time attendance validation using an event-driven design.</td>
       <td>
+        An event management system integrating Google Sheets, Apps Script, and n8n for registration, payment workflows, email automation, and attendance validation.
+      </td>
+      <td align="center">
         <a href="https://github.com/Raven-D3v/data-analytics-portfolio/blob/367f2938fca5c50f2be8632b78b30fe0b60eb7a1/Project/Automation/EventSync/README.md">
-          <img src="https://github.com/Raven-D3v/data-analytics-portfolio/blob/367f2938fca5c50f2be8632b78b30fe0b60eb7a1/Project/Automation/EventSync/src/image4.png" height="300"/>
+          <img src="https://github.com/Raven-D3v/data-analytics-portfolio/blob/367f2938fca5c50f2be8632b78b30fe0b60eb7a1/Project/Automation/EventSync/src/image4.png" height="200"/>
         </a>
       </td>
     </tr>
@@ -111,27 +169,25 @@ Here are selected systems I’ve built focused on automation, data, and real-wor
         </a>
       </td>
       <td>
-        Early version Telegram-to-Google Sheets automation for tracking income, expenses, and cash flow. Built using n8n and Supabase, enabling multiple users to link their Telegram accounts simultaneously. Currently open for limited public validation.
+        A Telegram-to-Google Sheets finance tracker built with n8n and Supabase, enabling users to log income, expenses, and cash flow through chat.
       </td>
       <td align="center">
-        <img src="https://github.com/Raven-D3v/data-analytics-portfolio/blob/ba05557a46bdfb75ad7409b36a7a02724ef31863/Project/Automation/TG-Finance-Tracker/Income.png" height="800"/>
+        <img src="https://github.com/Raven-D3v/data-analytics-portfolio/blob/ba05557a46bdfb75ad7409b36a7a02724ef31863/Project/Automation/TG-Finance-Tracker/Income.png" height="300"/>
       </td>
     </tr>
   </tbody>
 </table>
 
-  ### 📁 Portfolio  
-  🔗 **[View All Projects & Case Studies](https://github.com/Raven-D3v/data-analytics-portfolio)**
+🔗 **[Explore All Projects & Case Studies](https://github.com/Raven-D3v/data-analytics-portfolio)**
 
 ---
 
-## 🛠️ Tech Stack  
+## 🛠️ Tech Stack
 
-### 🔹 Data & Analytics  
+### 🔹 Data & Analytics
+
 <p>
   <img src="https://img.shields.io/badge/Excel-GoogleSheets-34A853?style=for-the-badge"/>
-</p>
-<p>
   <img src="https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white"/>
   <img src="https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white"/>
   <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white"/>
@@ -144,18 +200,24 @@ Here are selected systems I’ve built focused on automation, data, and real-wor
   <img src="https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
 </p>
 
-### 🔹 Automation & Integration  
+### 🔹 Business Analysis & Architecture
+
+<p>
+  <img src="https://img.shields.io/badge/BPMN-Process_Mapping-813cb9?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/ArchiMate-Enterprise_Architecture-813cb9?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Requirements-Business_Analysis-813cb9?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Solution-Design-813cb9?style=for-the-badge"/>
+</p>
+
+### 🔹 Automation & Integration
+
 <p>
   <img src="https://img.shields.io/badge/n8n-FF6D5A?style=for-the-badge"/>
-</p>
-<p>
   <img src="https://img.shields.io/badge/GAS-GoogleAppsScript-4285F4?style=for-the-badge"/>
-</p>
-<p>
   <img src="https://img.shields.io/badge/API-Integration-000000?style=for-the-badge"/>
 </p>
 
-### 🔹 Systems & Development  
+### 🔹 Systems & Development
 
 <p>
   <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white"/>
@@ -166,41 +228,35 @@ Here are selected systems I’ve built focused on automation, data, and real-wor
 <p>
   <img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white"/>
   <img src="https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white"/>
-</p>
-<p>
   <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
   <img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white"/>
-</p>
-<p>
   <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black"/>
 </p>
 
 ---
 
-## 📜 Certifications  
+## 📜 Certifications
 
-🎓 **Verified Certifications & Continuous Learning**  
+🎓 **Verified Certifications & Continuous Learning**
+
 🔗 [View Certifications on LinkedIn](https://www.linkedin.com/in/raven-rubin/details/certifications/)
 
 ---
 
-## 📊 What I Build  
-- 📈 Data Dashboards (Operational & Decision-Focused)  
-- 🔄 Automated Workflows (End-to-End)  
-- 🧩 Internal Tools (MVP Systems for Teams)  
-- 🔗 Integrated Systems (Multi-tool solutions)
+## 🤝 Collaboration
+
+I'm open to opportunities involving:
+
+- Business & Process Analysis
+- Process Improvement & Solution Design
+- Data Analytics & Dashboards
+- Workflow Automation & System Integration
+- Internal Tools & MVP Development
 
 ---
 
-## 🤝 Collaboration  
-I’m open to working on:
-- Data & Dashboard Projects  
-- Workflow Automation Systems  
-- MVP Tools for Startups / Teams  
+## 📫 Contact
 
----
-
-## 📫 Contact  
 🌍 **[All Links & Socials](https://linktr.ee/projectRaven)**  
 📧 project.raven2024@gmail.com
 
@@ -212,8 +268,8 @@ I’m open to working on:
   <a href="mailto:project.raven2024@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" /></a>
 </p>
 
-
 ---
 
-## ⚡ Philosophy  
-**Build systems. Solve problems. Keep moving forward. 🚀**
+## ⚡ Philosophy
+
+**Understand the business. Build the system. Solve the problem. 🚀**
