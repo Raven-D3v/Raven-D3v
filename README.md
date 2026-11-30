@@ -23,10 +23,10 @@ I analyze business processes and build **data-driven solutions** that help organ
 
 My work connects two key areas:
 
-- 🧩 **Business Analysis** — understanding problems, mapping processes, and identifying improvement opportunities.
-- ⚙️ **Automation & Integration** — connecting systems and automating repetitive workflows.
-- 📊 **Data Analytics** — transforming operational data into actionable insights.
-- 🔗 **Solution Design** — translating business needs into practical systems and solutions.
+- 🧩 **Business Analysis** — understanding problems, mapping processes, and identifying improvement opportunities. <br><br> 
+- ⚙️ **Automation & Integration** — connecting systems and automating repetitive workflows. <br><br>
+- 📊 **Data Analytics** — transforming operational data into actionable insights. <br><br>
+- 🔗 **Solution Design** — translating business needs into practical systems and solutions. <br><br>
 
 > 💡 Understand the problem. Design the solution. Build systems that work.
 
@@ -73,7 +73,6 @@ Explore my work through two specialized portfolios:
 <a href="https://github.com/Raven-D3v/BA-Raven">
   <img src="https://img.shields.io/badge/Explore-Business_Analysis-813cb9?style=for-the-badge"/>
 </a>
-
     </td>
     <td width="50%" valign="top" align="center">
 
@@ -93,7 +92,6 @@ Explore my work through two specialized portfolios:
 <a href="https://github.com/Raven-D3v/data-analytics-portfolio">
   <img src="https://img.shields.io/badge/Explore-Automation_&_Data-813cb9?style=for-the-badge"/>
 </a>
-
     </td>
   </tr>
 </table>
@@ -178,7 +176,7 @@ Selected projects demonstrating my experience in business solutions, system inte
   </tbody>
 </table>
 
-🔗 **[Explore All Projects & Case Studies](https://github.com/Raven-D3v/data-analytics-portfolio)**
+🔗 **[Explore Automation / Data - Projects & Case Studies](https://github.com/Raven-D3v/data-analytics-portfolio)**
 
 ---
 
@@ -272,4 +270,6 @@ I'm open to opportunities involving:
 
 ## ⚡ Philosophy
 
-**Understand the business. Build the system. Solve the problem. 🚀**
+**Understand the business. Build the system. Solve the problem.🚀** <br><br>
+
+*Keep Moving Forward*
