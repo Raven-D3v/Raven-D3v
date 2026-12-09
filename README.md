@@ -247,7 +247,7 @@ I create **ArchiMate diagrams that help clients visualize business processes, un
 
 ---
 
-## 🏥 Healthcare Analytics
+### 🏥 Healthcare Analytics
 
 <details>
 <summary>Click to Expand</summary>
