@@ -193,12 +193,12 @@ I create **ArchiMate diagrams that help clients visualize business processes, un
 
 ---
 
-## 🏛️ Data Analytics and Visualization
+## 📈 Data Analytics and Visualization
 
 <details>
 <summary>Click to Expand</summary>
 
-### 📈 Business Intelligence
+### 🔎 Business Intelligence
 <details>
 <summary>Click to Expand</summary>
 
@@ -243,38 +243,15 @@ I create **ArchiMate diagrams that help clients visualize business processes, un
   </tbody>
 </table>
 
-</details>
-
 ---
 
-### 🏥 Healthcare Analytics
+</details>
+
+### 🔎 Healthcare Analytics
 
 <details>
 <summary>Click to Expand</summary>
   
-### Business Problem
-
-Hospitals face challenges in analyzing patient flow, service usage, and efficiency due to **disparate data sources and manual reporting processes**.
-
-### Methodology
-
-* SQL analysis on 2M+ row datasets using **DuckDB in Google Colab**.
-* Excel dashboards redesigned with **slicers, pivot tables, and advanced formulas**.
-* Freelance client projects with **custom branding and stakeholder-focused KPIs**.
-
-### Skills Applied
-
-* SQL (DuckDB, Query optimization)
-* Excel (Dashboards, PivotTables, Automation)
-* Data Visualization (Storytelling, Slicers, Custom formatting)
-
-### Results & Business Recommendations
-
-* Reduced reporting time from **hours to minutes** with automated dashboards.
-* Identified demographic and insurance insights to guide hospital resource allocation.
-* Recommended dashboard adoption for continuous monitoring of patient throughput.
-
-### **Healthcare Projects:**
 <table>
   <thead>
     <tr>
@@ -305,35 +282,15 @@ Hospitals face challenges in analyzing patient flow, service usage, and efficien
   </tbody>
 </table>
 
-</details>
-
 ---
 
-## 🏛 Government Analytics
+</details>
+
+### 🔎 Government Analytics
 
 <details>
 <summary>Click to Expand</summary>
 
-### Business Problem
-
-Election data is complex, often scattered, and requires clear communication to the public and policymakers.
-
-### Methodology
-
-* Collected and cleaned **105K+ precinct-level records**.
-* Built **interactive Tableau dashboards** with filters and candidate comparisons.
-
-### Skills Applied
-
-* Tableau (Interactive dashboards, storytelling)
-* Data wrangling & visualization
-
-### Results & Recommendations
-
-* Delivered a clear, interactive view of election results.
-* Enabled comparisons across candidates and regions for more transparent reporting.
-
-### **Government-Related Project:**
 <table>
   <thead>
     <tr>
@@ -352,8 +309,6 @@ Election data is complex, often scattered, and requires clear communication to t
 </table>
 
 </details>
-
----
 
 </details>
 
