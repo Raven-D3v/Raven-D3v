@@ -154,7 +154,7 @@ Selected projects demonstrating my experience in business solutions, system inte
     <!--Start of Rockstar Games--> 
     <tr>
       <td>
-        <a href="Project-BA/Case-Studies/001-Rockstar-Games/README.md">
+        <a href="https://github.com/Raven-D3v/BA-Raven/tree/main/Project-BA/Case-Studies/001-Rockstar-Games">
           001 Rockstar Games Analysis
         </a>
       </td>
@@ -165,8 +165,8 @@ Selected projects demonstrating my experience in business solutions, system inte
         </ul>
       </td>
       <td>
-        <a href="Project-BA/Case-Studies/001-Rockstar-Games/README.md">
-          <img src="Project-BA/Case-Studies/001-Rockstar-Games/src/Rockstar-Banner.webp" alt="Rockstar Games Logo" width="500"/>
+        <a href="https://github.com/Raven-D3v/BA-Raven/tree/main/Project-BA/Case-Studies/001-Rockstar-Games">
+          <img src="https://github.com/Raven-D3v/BA-Raven/blob/main/Project-BA/Case-Studies/001-Rockstar-Games/README.md" alt="Rockstar Games Logo" width="500"/>
         </a>
       </td>
     </tr>
