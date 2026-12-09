@@ -193,6 +193,15 @@ I create **ArchiMate diagrams that help clients visualize business processes, un
 
 ---
 
+## 🏛️ Data Analytics and Visualization
+
+<details>
+<summary>Click to Expand</summary>
+
+</details>
+
+---
+
 ## 🛠️ Tech Stack
 
 ### 🔹 Data & Analytics
