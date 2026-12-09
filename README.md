@@ -49,11 +49,57 @@ My work connects two key areas:
 
 ---
 
+## 📁 Portfolios
+
+Explore my work through two specialized portfolios:
+
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center">
+
+### 🧩 Business Analysis Portfolio
+
+**Understanding Business. Improving Processes.**
+
+- Business Process Analysis
+- BPMN & Process Mapping
+- Requirements Analysis
+- Root Cause Analysis
+- Solution Design
+- Enterprise Architecture
+
+<br/>
+
+<a href="https://github.com/Raven-D3v/BA-Raven">
+  <img src="https://img.shields.io/badge/Explore-Business_Analysis-813cb9?style=for-the-badge"/>
+</a>
+    </td>
+    <td width="50%" valign="top" align="center">
+
+### ⚙️ Automation & Data Analytics
+
+**Building Systems. Transforming Data.**
+
+- Data Analytics & Dashboards
+- Workflow Automation
+- System Integration
+- API & Process Automation
+- Internal Tools & MVP Systems
+- Data Management Solutions
+
+<br/>
+
+<a href="https://github.com/Raven-D3v/data-analytics-portfolio">
+  <img src="https://img.shields.io/badge/Explore-Automation_&_Data-813cb9?style=for-the-badge"/>
+</a>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## ⚙️ Featured Projects
 
-<details>
-<summary>Click to Expand</summary>
- 
 Selected projects demonstrating my experience in business solutions, system integration, data, and automation.
 
 <table>
@@ -130,232 +176,7 @@ Selected projects demonstrating my experience in business solutions, system inte
   </tbody>
 </table>
 
-</details>
-
----
-
-## 📊 Business Process Analysis
-<details>
-<summary>Click to Expand</summary>
-
-<table>
-  <thead>
-    <tr>
-      <th>Project</th>
-      <th>Description</th>
-      <th>Preview</th>
-    </tr>
-  </thead>
-  <tbody>
-    <!--Start of Rockstar Games--> 
-    <tr>
-      <td>
-        <a href="Project-BA/Case-Studies/001-Rockstar-Games/README.md">
-          001 Rockstar Games Analysis
-        </a>
-      </td>
-      <td>
-        <ul>
-          Analyzes Rockstar Games’ business context and models As-Is/To-Be release processes to identify improvement opportunities.<br><br>
-          <em>Note: An independent conceptual case study, not Rockstar Games' actual internal processes.</em>
-        </ul>
-      </td>
-      <td>
-        <a href="Project-BA/Case-Studies/001-Rockstar-Games/README.md">
-          <img src="Project-BA/Case-Studies/001-Rockstar-Games/src/Rockstar-Banner.webp" alt="Rockstar Games Logo" width="500"/>
-        </a>
-      </td>
-    </tr>
-    <!--End of Rockstar Games-->
-  </tbody>
-</table>
-</details>
-
----
-
-## 🏛️ Enterprise Architecture
-
-<details>
-<summary>Click to Expand</summary>
-
-I create **ArchiMate diagrams that help clients visualize business processes, understand system relationships, and communicate complex enterprise architectures.**
-
-* 💼 **Client Projects:** Explore completed freelance architecture modeling projects.
-* ⭐ **Client Reviews:** Read feedback from clients about project quality, communication, and delivery.
-
-📐 [View Freelance ArchiMate Projects on Fiverr](https://www.fiverr.com/users/ravennn_kr/portfolio?)
-
-⭐ [Read Client Reviews](https://www.fiverr.com/ravennn_kr/do-archimate-architecture-diagram)
-
-<p align="center"> <img src="src/Fiverr-Archi-Reviews.png" alt="Archimate Client Reviews - FIverr" width="50%"></p>
-
-</details>
-
----
-
-## 🏛️ Data Analytics and Visualization
-
-<details>
-<summary>Click to Expand</summary>
-
-### 📈 Business Intelligence
-<details>
-<summary>Click to Expand</summary>
-
-<table>
-  <thead>
-    <tr>
-      <th>Project</th>
-      <th>Description</th>
-      <th>Preview</th>
-    </tr>
-  </thead>
-  <tbody>
-    <!--Start of Website Traffic & SEO Baseline Analysis-->
-    <tr>
-      <td><a href="Project/Web-Analytics/Website%20Traffic%20&%20Google%20Search%20Visibility%20Baseline%20Analysis%20(Client)/README.md">Website Traffic & SEO Baseline Analysis</a></td>
-      <td>Sanitized enterprise case study using <b>real client website data</b>, with actionable recommendations for SEO, UX, and content optimization. All sensitive client information anonymized.</td>
-      <td>
-        <a href="Project/Web-Analytics/Website%20Traffic%20&%20Google%20Search%20Visibility%20Baseline%20Analysis%20(Client)/README.md">
-          <img src="Project/Web-Analytics/Website%20Traffic%20&%20Google%20Search%20Visibility%20Baseline%20Analysis%20(Client)//src/Web%20Analysis%20Report%202026%20-%20SS1.png" height="300"/>
-        </a>
-      </td>
-    </tr>
-    <!--End of Website Traffic & SEO Baseline Analysis-->   
-    <!--Start of Resort Payment Collection Dashboard-->
-    <tr>
-      <td><a href="https://github.com/Raven-D3v/data-analytics-portfolio/tree/main/Project/Excel/Resort%20Payment%20Collection%20-%20Excel%20Dashboard">Resort Payment Collection Dashboard (Excel)</a></td>
-      <td>Client-based project consolidating multiple resort data into a single interactive Excel dashboard. All confidential data removed for public use. Tracks deposits, full payments, and revenue distribution by country.</td>
-      <td><a href="https://github.com/Raven-D3v/data-analytics-portfolio/blob/main/Project/Excel/Resort%20Payment%20Collection%20-%20Excel%20Dashboard/README.md"> <img src="https://github.com/Raven-D3v/data-analytics-portfolio/blob/9ba0d188161f9bfbe6c647792d23beac35afb196/Project/Excel/Resort%20Payment%20Collection%20-%20Excel%20Dashboard/Resort%20Payment%20Collection%20-%20Excel%20Dashboard%20-%20img%20ss%20.png" width="500"/></a></td>
-    </tr>
-    <!--End of Resort Payment Collection Dashboard-->
-    <!--Start of Sales Performance Dashboard-->
-    <tr>
-      <td><a href="https://github.com/Raven-D3v/data-analytics-portfolio/tree/99e71cab9f8c775bfd2c38e8025b9c5185c79d1b/Project/Excel/Sales%20Performance%20Dashboard%20(Excel)">Sales Performance Dashboard (Excel)</a></td>
-      <td>Custom e-commerce dataset used to analyze monthly sales trends, top-performing products, and high-value customers through pivot charts and slicers.</td>
-      <td>
-        <a href="https://github.com/Raven-D3v/data-analytics-portfolio/tree/main/Project/Excel/Sales%20Performance%20Dashboard%20(Excel)">
-          <img src="https://github.com/Raven-D3v/data-analytics-portfolio/blob/495052c1d8669df0d96bcbd080c2274aa2129112/Project/Sales%20Performance%20Dashboard%20(Excel)/sales_dashboard.png" width="500"/>
-        </a>
-      </td>
-    </tr>
-    <!--End of Sales Performance Dashboard-->
-  </tbody>
-</table>
-
-</details>
-
----
-
-## 🏥 Healthcare Analytics
-
-<details>
-<summary>Click to Expand</summary>
-  
-### Business Problem
-
-Hospitals face challenges in analyzing patient flow, service usage, and efficiency due to **disparate data sources and manual reporting processes**.
-
-### Methodology
-
-* SQL analysis on 2M+ row datasets using **DuckDB in Google Colab**.
-* Excel dashboards redesigned with **slicers, pivot tables, and advanced formulas**.
-* Freelance client projects with **custom branding and stakeholder-focused KPIs**.
-
-### Skills Applied
-
-* SQL (DuckDB, Query optimization)
-* Excel (Dashboards, PivotTables, Automation)
-* Data Visualization (Storytelling, Slicers, Custom formatting)
-
-### Results & Business Recommendations
-
-* Reduced reporting time from **hours to minutes** with automated dashboards.
-* Identified demographic and insurance insights to guide hospital resource allocation.
-* Recommended dashboard adoption for continuous monitoring of patient throughput.
-
-### **Healthcare Projects:**
-<table>
-  <thead>
-    <tr>
-      <th>Project</th>
-      <th>Description</th>
-      <th>Preview</th>
-    </tr>
-  </thead>
-  <tbody>
-    <!-- SPARCS SQL Insights: Analyzing 2M+ Hospital Records -->
-    <tr>
-      <td><a href="https://github.com/Raven-D3v/data-analytics-portfolio/blob/main/Project%2FSQL%2FSPARCS%20-%20Hospital%202M%20Dataset%2FREADME.md">SPARCS SQL Insights: Analyzing 2M+ Hospital Records</a></td>
-      <td>SQL-powered analysis of the New York SPARCS dataset (2M+ hospital discharge records), using DuckDB in Google Colab to uncover trends in patient demographics, insurance distribution, hospital efficiency, and revenue insights.</td>
-      <td><img src="https://github.com/Raven-D3v/data-analytics-portfolio/blob/main/Project%2FSQL%2FSPARCS%20-%20Hospital%202M%20Dataset%2FSPARCS-Hospital.png" width="700"/></td>
-    </tr>
-    <!-- Hospital Data Dashboard – v2 (Improved) -->
-     <tr>
-      <td><a href="https://github.com/Raven-D3v/data-analytics-portfolio/blob/941a03dc76cc376cd529a5d3e8d6a454fe693a92/Project/Hospital%20Data%20Dashboard%20(Excel)%20V2%20%E2%80%93%20BETTER%20DASHBOARD!!/README.md">Hospital Data Dashboard – v2 (Improved)</a></td>
-      <td>Upgraded Excel dashboard using real hospital outpatient data (2,570+ rows), redesigned with improved layout, slicers, and storytelling based on expert feedback and real-world application.</td>
-      <td><img src="https://github.com/Raven-D3v/data-analytics-portfolio/blob/495052c1d8669df0d96bcbd080c2274aa2129112/Project/Hospital%20Data%20Dashboard%20(Excel)%20V2%20%E2%80%93%20BETTER%20DASHBOARD!!/dashboard.png" width="500"/></td>
-    </tr>
-    <!-- Hospital Data Dashboard – Freelance v1 -->
-    <tr>
-      <td><a href="Project/Hospital%20Data%20Dashboard%20(Excel)%20%E2%80%93%20First%20Freelance%20Project/README.md">Hospital Data Dashboard – Freelance v1</a></td>
-      <td>First client-based Excel dashboard project analyzing 2,570 rows of hospital data, built with custom branding and focused on patient flow, service types, and waiting time insights.</td>
-      <td><img src="https://github.com/Raven-D3v/data-analytics-portfolio/blob/495052c1d8669df0d96bcbd080c2274aa2129112/Project/Hospital%20Data%20Dashboard%20(Excel)%20%E2%80%93%20First%20Freelance%20Project/hospital_dashboard.png" width="500"/></td>
-    </tr>
-  </tbody>
-</table>
-
-</details>
-
----
-
-## 🏛 Government Analytics
-
-<details>
-<summary>Click to Expand</summary>
-
-### Business Problem
-
-Election data is complex, often scattered, and requires clear communication to the public and policymakers.
-
-### Methodology
-
-* Collected and cleaned **105K+ precinct-level records**.
-* Built **interactive Tableau dashboards** with filters and candidate comparisons.
-
-### Skills Applied
-
-* Tableau (Interactive dashboards, storytelling)
-* Data wrangling & visualization
-
-### Results & Recommendations
-
-* Delivered a clear, interactive view of election results.
-* Enabled comparisons across candidates and regions for more transparent reporting.
-
-### **Government-Related Project:**
-<table>
-  <thead>
-    <tr>
-      <th>Project</th>
-      <th>Description</th>
-      <th>Preview</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><a href="https://github.com/Raven-D3v/data-analytics-portfolio/blob/96a815870add9aa11395cc00858aaee28f5fc22a/Project/Tableau/Philippines%202022%20Presidential%20Election%20-%20Analysis/README.md">Philippines 2022 Presidential Election – TABLEAU INTERACTIVE DASHBOARD</a></td>
-      <td>Interactive Tableau dashboard analyzing the 2022 Philippine presidential election using precinct-level data (105K+ rows), featuring dynamic filters, vote margins, and candidate comparisons for data-driven storytelling.</td>
-      <td><img src="https://github.com/Raven-D3v/data-analytics-portfolio/blob/9842b0f926fe7fabf27e5782f610fbcb70c3cccb/Project/Tableau/Philippines%202022%20Presidential%20Election%20-%20Analysis/Src/PhElect2022-Tableau-dashboard.png" width="700"/></td>
-    </tr>
-  </tbody>
-</table>
-
-</details>
-
----
-
-</details>
+🔗 **[Explore Automation / Data - Projects & Case Studies](https://github.com/Raven-D3v/data-analytics-portfolio)**
 
 ---
 
