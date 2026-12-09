@@ -49,7 +49,7 @@ My work connects two key areas:
 
 ---
 
-## ⚙️ Featured Projects
+## 🤖 Automation & Applied Data Systems 
 
 <details>
 <summary>Click to Expand</summary>
