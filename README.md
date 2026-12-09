@@ -191,7 +191,7 @@ I create **ArchiMate diagrams that help clients visualize business processes, un
 
 ⭐ [Read Client Reviews](https://www.fiverr.com/ravennn_kr/do-archimate-architecture-diagram)
 
-<p align="center"> <img src="src/Fiverr-Archi-Reviews.png" alt="Archimate Client Reviews - FIverr" width="50%"></p>
+<p align="center"> <img src="https://github.com/Raven-D3v/BA-Raven/blob/main/src/Fiverr-Archi-Reviews.png" alt="Archimate Client Reviews - FIverr" width="50%"></p>
 
 </details>
 
