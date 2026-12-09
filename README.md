@@ -49,57 +49,11 @@ My work connects two key areas:
 
 ---
 
-## 📁 Portfolios
-
-Explore my work through two specialized portfolios:
-
-<table>
-  <tr>
-    <td width="50%" valign="top" align="center">
-
-### 🧩 Business Analysis Portfolio
-
-**Understanding Business. Improving Processes.**
-
-- Business Process Analysis
-- BPMN & Process Mapping
-- Requirements Analysis
-- Root Cause Analysis
-- Solution Design
-- Enterprise Architecture
-
-<br/>
-
-<a href="https://github.com/Raven-D3v/BA-Raven">
-  <img src="https://img.shields.io/badge/Explore-Business_Analysis-813cb9?style=for-the-badge"/>
-</a>
-    </td>
-    <td width="50%" valign="top" align="center">
-
-### ⚙️ Automation & Data Analytics
-
-**Building Systems. Transforming Data.**
-
-- Data Analytics & Dashboards
-- Workflow Automation
-- System Integration
-- API & Process Automation
-- Internal Tools & MVP Systems
-- Data Management Solutions
-
-<br/>
-
-<a href="https://github.com/Raven-D3v/data-analytics-portfolio">
-  <img src="https://img.shields.io/badge/Explore-Automation_&_Data-813cb9?style=for-the-badge"/>
-</a>
-    </td>
-  </tr>
-</table>
-
----
-
 ## ⚙️ Featured Projects
 
+<details>
+<summary>Click to Expand</summary>
+ 
 Selected projects demonstrating my experience in business solutions, system integration, data, and automation.
 
 <table>
@@ -176,7 +130,66 @@ Selected projects demonstrating my experience in business solutions, system inte
   </tbody>
 </table>
 
-🔗 **[Explore Automation / Data - Projects & Case Studies](https://github.com/Raven-D3v/data-analytics-portfolio)**
+</details>
+
+---
+
+## 📊 Business Process Analysis
+<details>
+<summary>Click to Expand</summary>
+
+<table>
+  <thead>
+    <tr>
+      <th>Project</th>
+      <th>Description</th>
+      <th>Preview</th>
+    </tr>
+  </thead>
+  <tbody>
+    <!--Start of Rockstar Games--> 
+    <tr>
+      <td>
+        <a href="Project-BA/Case-Studies/001-Rockstar-Games/README.md">
+          001 Rockstar Games Analysis
+        </a>
+      </td>
+      <td>
+        <ul>
+          Analyzes Rockstar Games’ business context and models As-Is/To-Be release processes to identify improvement opportunities.<br><br>
+          <em>Note: An independent conceptual case study, not Rockstar Games' actual internal processes.</em>
+        </ul>
+      </td>
+      <td>
+        <a href="Project-BA/Case-Studies/001-Rockstar-Games/README.md">
+          <img src="Project-BA/Case-Studies/001-Rockstar-Games/src/Rockstar-Banner.webp" alt="Rockstar Games Logo" width="500"/>
+        </a>
+      </td>
+    </tr>
+    <!--End of Rockstar Games-->
+  </tbody>
+</table>
+</details>
+
+---
+
+## 🏛️ Enterprise Architecture
+
+<details>
+<summary>Click to Expand</summary>
+
+I create **ArchiMate diagrams that help clients visualize business processes, understand system relationships, and communicate complex enterprise architectures.**
+
+* 💼 **Client Projects:** Explore completed freelance architecture modeling projects.
+* ⭐ **Client Reviews:** Read feedback from clients about project quality, communication, and delivery.
+
+📐 [View Freelance ArchiMate Projects on Fiverr](https://www.fiverr.com/users/ravennn_kr/portfolio?)
+
+⭐ [Read Client Reviews](https://www.fiverr.com/ravennn_kr/do-archimate-architecture-diagram)
+
+<p align="center"> <img src="src/Fiverr-Archi-Reviews.png" alt="Archimate Client Reviews - FIverr" width="50%"></p>
+
+</details>
 
 ---
 
