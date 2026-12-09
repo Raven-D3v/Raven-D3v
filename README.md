@@ -48,7 +48,11 @@ My work connects two key areas:
 </table>
 
 ---
+# FEATURED PROJECTS
 
+<details>
+<summary>Click to Expand</summary>
+ 
 ## 🤖 Automation & Applied Data Systems 
 
 <details>
@@ -307,6 +311,8 @@ I create **ArchiMate diagrams that help clients visualize business processes, un
     </tr>
   </tbody>
 </table>
+
+</details>
 
 </details>
 
