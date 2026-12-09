@@ -48,10 +48,10 @@ My work connects two key areas:
 </table>
 
 ---
-# FEATURED PROJECTS
+# ⚙️ FEATURED PROJECTS
 
 <details>
-<summary>Click to Expand</summary>
+<summary><b>Click to Expand</b></summary>
  
 ## 🤖 Automation & Applied Data Systems 
 
