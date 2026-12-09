@@ -217,11 +217,11 @@ I create **ArchiMate diagrams that help clients visualize business processes, un
   <tbody>
     <!--Start of Website Traffic & SEO Baseline Analysis-->
     <tr>
-      <td><a href="Project/Web-Analytics/Website%20Traffic%20&%20Google%20Search%20Visibility%20Baseline%20Analysis%20(Client)/README.md">Website Traffic & SEO Baseline Analysis</a></td>
+      <td><a href="https://github.com/Raven-D3v/data-analytics-portfolio/blob/main/Project/Web-Analytics/Website%20Traffic%20&%20Google%20Search%20Visibility%20Baseline%20Analysis%20(Client)/README.md">Website Traffic & SEO Baseline Analysis</a></td>
       <td>Sanitized enterprise case study using <b>real client website data</b>, with actionable recommendations for SEO, UX, and content optimization. All sensitive client information anonymized.</td>
       <td>
-        <a href="Project/Web-Analytics/Website%20Traffic%20&%20Google%20Search%20Visibility%20Baseline%20Analysis%20(Client)/README.md">
-          <img src="Project/Web-Analytics/Website%20Traffic%20&%20Google%20Search%20Visibility%20Baseline%20Analysis%20(Client)//src/Web%20Analysis%20Report%202026%20-%20SS1.png" height="300"/>
+        <a href="https://github.com/Raven-D3v/data-analytics-portfolio/blob/main/Project/Web-Analytics/Website%20Traffic%20&%20Google%20Search%20Visibility%20Baseline%20Analysis%20(Client)/README.md">
+          <img src="https://github.com/Raven-D3v/data-analytics-portfolio/blob/main/Project/Web-Analytics/Website%20Traffic%20%26%20Google%20Search%20Visibility%20Baseline%20Analysis%20(Client)/src/Web%20Analysis%20Report%202026%20-%20SS1.png" height="300"/>
         </a>
       </td>
     </tr>
