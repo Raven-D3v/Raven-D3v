@@ -2,14 +2,23 @@
   <img src="https://github.com/Raven-D3v/ProjectData/blob/cfd1a96f7061a82591aa32b261e3a49bfe2e120d/6109140179248857812.jpg" alt="Banner"/>
 </p>
 
+
 <h1 align="center">RavenKlein T. Rubin</h1>
 
-<h3 align="center">"Project Raven"</h3>
+<h3 align="center">Business Analyst</h3>
 
 <p align="center">
-  🧩 <strong>Business Analysis & Solutions Builder</strong><br/>
-  Business Analysis • Data Analytics • Process Automation • System Integration
+  <strong>Process Improvement • Data Analytics • Systems Implementation</strong>
 </p>
+
+<p align="center">
+  Understand the business. Design the solution. Make it work.
+</p>
+
+<p align="center">
+  <em>Project Raven - Professional Portfolio</em>
+</p>
+
 
 ---
 
@@ -17,28 +26,26 @@
   <tr>
     <td width="70%">
 
+
 ## 🚀 What I Do
 
-I analyze business processes and build **data-driven solutions** that help organizations improve operations, reduce manual work, and make better decisions.
+I'm a **Business Analyst** focused on understanding business operations and translating business needs into practical, data-driven system solutions.
 
-My work connects two key areas:
+My work connects three areas:
 
-- 🧩 **Business Analysis** — understanding problems, mapping processes, and identifying improvement opportunities. <br><br> 
-- ⚙️ **Automation & Integration** — connecting systems and automating repetitive workflows. <br><br>
-- 📊 **Data Analytics** — transforming operational data into actionable insights. <br><br>
-- 🔗 **Solution Design** — translating business needs into practical systems and solutions. <br><br>
+- 🧩 **Business Analysis** — understanding business needs, analyzing processes, and defining improvement opportunities. <br><br>
+- 📊 **Data & Decision Support** — analyzing operational data and building dashboards that support better decisions. <br><br>
+- ⚙️ **Systems & Implementation** — translating requirements into workflows through ERP exploration, automation, and system integration. <br><br>
 
-> 💡 Understand the problem. Design the solution. Build systems that work.
-
----
+> 💡 Understand the business. Design the solution. Make it work. <br>
 
 ## 🧠 My Approach
 
-- Understand how the business operates.
-- Identify process gaps and inefficiencies.
-- Define requirements and improvement opportunities.
-- Design practical solutions and system workflows.
-- Use data and automation to improve business operations.
+1. **Understand** — examine business operations, stakeholders, and objectives.
+2. **Analyze** — identify process gaps, operational issues, and data insights.
+3. **Design** — define requirements, workflows, and potential solutions.
+4. **Implement** — configure or build practical systems and automations.
+5. **Evaluate** — assess whether the solution addresses the original business need.
 
     </td>
     <td align="center" width="30%">
