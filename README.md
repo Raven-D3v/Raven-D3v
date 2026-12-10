@@ -343,56 +343,63 @@ I create **ArchiMate diagrams that help clients visualize business processes, un
 
 ---
 
-## 🛠️ Tech Stack
+## 💼 Core Capabilities
 
-### 🔹 Data & Analytics
+<details>
+<summary>Click to Expand</summary>
 
-<p>
-  <img src="https://img.shields.io/badge/Excel-GoogleSheets-34A853?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white"/>
-</p>
-<p>
-  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54"/>
-  <img src="https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black"/>
-  <img src="https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-</p>
-
-### 🔹 Business Analysis & Architecture
+### 🔹 Business Analysis & Process Modeling
 
 <p>
   <img src="https://img.shields.io/badge/BPMN-Process_Mapping-813cb9?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/ArchiMate-Enterprise_Architecture-813cb9?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Requirements-Business_Analysis-813cb9?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Requirements-Analysis-813cb9?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Workflow-Analysis-813cb9?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Solution-Design-813cb9?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Gap-Analysis-813cb9?style=for-the-badge"/>
 </p>
 
-### 🔹 Automation & Integration
+### 🔹 ERP & Business Systems
+
+<p>
+  <img src="https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&logo=odoo&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Database-Design-336791?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/System-Integration-000000?style=for-the-badge"/>
+</p>
+
+### 🔹 Data Analytics & Decision Support
+
+<p>
+  <img src="https://img.shields.io/badge/Excel-GoogleSheets-34A853?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+</p>
+
+### 🔹 Workflow Automation & Integration
 
 <p>
   <img src="https://img.shields.io/badge/n8n-FF6D5A?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/GAS-GoogleAppsScript-4285F4?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/API-Integration-000000?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Google_Apps_Script-4285F4?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/REST_API-Integration-000000?style=for-the-badge"/>
 </p>
 
-### 🔹 Systems & Development
+### 🔹 Technical & Development Fundamentals
 
 <p>
-  <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E"/>
-  <img src="https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white"/>
-</p>
-<p>
-  <img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/>
+  <img src="https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white"/>
   <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black"/>
 </p>
+
+</details>
 
 ---
 
@@ -406,13 +413,14 @@ I create **ArchiMate diagrams that help clients visualize business processes, un
 
 ## 🤝 Collaboration
 
-I'm open to opportunities involving:
+I'm interested in opportunities involving:
 
-- Business & Process Analysis
-- Process Improvement & Solution Design
-- Data Analytics & Dashboards
+- Business Analysis & Requirements Gathering
+- Business Process Analysis & Improvement
+- Business Intelligence & Data Visualization
+- ERP / Business Systems Analysis
 - Workflow Automation & System Integration
-- Internal Tools & MVP Development
+- Solution Design & Implementation Support
 
 ---
 
