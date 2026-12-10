@@ -131,6 +131,22 @@ Selected projects demonstrating my experience in business solutions, system inte
         <img src="https://github.com/Raven-D3v/data-analytics-portfolio/blob/ba05557a46bdfb75ad7409b36a7a02724ef31863/Project/Automation/TG-Finance-Tracker/Income.png" height="300"/>
       </td>
     </tr>
+   <!-- Mini Retail ERP - Odoo -->
+    <tr>
+      <td align="center">
+        <a href="https://github.com/Raven-D3v/data-analytics-portfolio/blob/main/Project/Automation/mini-retail-erp-odoo/README.md">
+          <strong>Mini Retail ERP - Odoo</strong>
+        </a>
+      </td>
+      <td>
+        A self-directed Odoo ERP workflow exploration simulating retail order fulfillment by connecting CRM, Sales, and Inventory. Demonstrates business process analysis, ERP workflow understanding, and systems thinking.
+      </td>
+      <td align="center">
+        <a href="https://github.com/Raven-D3v/data-analytics-portfolio/blob/main/Project/Automation/mini-retail-erp-odoo/README.md">
+          <img src="https://github.com/Raven-D3v/data-analytics-portfolio/blob/main/Project/Automation/mini-retail-erp-odoo/src/image.png" height="200"/>
+        </a>
+      </td>
+    </tr>
   </tbody>
 </table>
 
