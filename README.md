@@ -2,14 +2,23 @@
   <img src="https://github.com/Raven-D3v/ProjectData/blob/cfd1a96f7061a82591aa32b261e3a49bfe2e120d/6109140179248857812.jpg" alt="Banner"/>
 </p>
 
+
 <h1 align="center">RavenKlein T. Rubin</h1>
 
-<h3 align="center">"Project Raven"</h3>
+<h3 align="center">Business Analyst</h3>
 
 <p align="center">
-  🧩 <strong>Business Analysis & Solutions Builder</strong><br/>
-  Business Analysis • Data Analytics • Process Automation • System Integration
+  <strong>Process Improvement • Data Analytics • Systems Implementation</strong>
 </p>
+
+<p align="center">
+  Understand the business. Design the solution. Make it work.
+</p>
+
+<p align="center">
+  <em>Project Raven - Professional Portfolio</em>
+</p>
+
 
 ---
 
@@ -17,28 +26,26 @@
   <tr>
     <td width="70%">
 
+
 ## 🚀 What I Do
 
-I analyze business processes and build **data-driven solutions** that help organizations improve operations, reduce manual work, and make better decisions.
+I'm a **Business Analyst** focused on understanding business operations and translating business needs into practical, data-driven system solutions.
 
-My work connects two key areas:
+My work connects three areas:
 
-- 🧩 **Business Analysis** — understanding problems, mapping processes, and identifying improvement opportunities. <br><br> 
-- ⚙️ **Automation & Integration** — connecting systems and automating repetitive workflows. <br><br>
-- 📊 **Data Analytics** — transforming operational data into actionable insights. <br><br>
-- 🔗 **Solution Design** — translating business needs into practical systems and solutions. <br><br>
+- 🧩 **Business Analysis** — understanding business needs, analyzing processes, and defining improvement opportunities. <br><br>
+- 📊 **Data & Decision Support** — analyzing operational data and building dashboards that support better decisions. <br><br>
+- ⚙️ **Systems & Implementation** — translating requirements into workflows through ERP exploration, automation, and system integration. <br><br>
 
-> 💡 Understand the problem. Design the solution. Build systems that work.
-
----
+> 💡 Understand the business. Design the solution. Make it work. <br>
 
 ## 🧠 My Approach
 
-- Understand how the business operates.
-- Identify process gaps and inefficiencies.
-- Define requirements and improvement opportunities.
-- Design practical solutions and system workflows.
-- Use data and automation to improve business operations.
+1. **Understand** — examine business operations, stakeholders, and objectives.
+2. **Analyze** — identify process gaps, operational issues, and data insights.
+3. **Design** — define requirements, workflows, and potential solutions.
+4. **Implement** — configure or build practical systems and automations.
+5. **Evaluate** — assess whether the solution addresses the original business need.
 
     </td>
     <td align="center" width="30%">
@@ -48,58 +55,16 @@ My work connects two key areas:
 </table>
 
 ---
+# ⚙️ FEATURED PROJECTS
 
-## 📁 Portfolios
+<details>
+<summary><b>Click to Expand</b></summary>
+ 
+## 🤖 Automation & Applied Data Systems 
 
-Explore my work through two specialized portfolios:
-
-<table>
-  <tr>
-    <td width="50%" valign="top" align="center">
-
-### 🧩 Business Analysis Portfolio
-
-**Understanding Business. Improving Processes.**
-
-- Business Process Analysis
-- BPMN & Process Mapping
-- Requirements Analysis
-- Root Cause Analysis
-- Solution Design
-- Enterprise Architecture
-
-<br/>
-
-<a href="https://github.com/Raven-D3v/BA-Raven">
-  <img src="https://img.shields.io/badge/Explore-Business_Analysis-813cb9?style=for-the-badge"/>
-</a>
-    </td>
-    <td width="50%" valign="top" align="center">
-
-### ⚙️ Automation & Data Analytics
-
-**Building Systems. Transforming Data.**
-
-- Data Analytics & Dashboards
-- Workflow Automation
-- System Integration
-- API & Process Automation
-- Internal Tools & MVP Systems
-- Data Management Solutions
-
-<br/>
-
-<a href="https://github.com/Raven-D3v/data-analytics-portfolio">
-  <img src="https://img.shields.io/badge/Explore-Automation_&_Data-813cb9?style=for-the-badge"/>
-</a>
-    </td>
-  </tr>
-</table>
-
----
-
-## ⚙️ Featured Projects
-
+<details>
+<summary>Click to Expand</summary>
+ 
 Selected projects demonstrating my experience in business solutions, system integration, data, and automation.
 
 <table>
@@ -173,63 +138,268 @@ Selected projects demonstrating my experience in business solutions, system inte
         <img src="https://github.com/Raven-D3v/data-analytics-portfolio/blob/ba05557a46bdfb75ad7409b36a7a02724ef31863/Project/Automation/TG-Finance-Tracker/Income.png" height="300"/>
       </td>
     </tr>
+   <!-- Mini Retail ERP - Odoo -->
+    <tr>
+      <td align="center">
+        <a href="https://github.com/Raven-D3v/data-analytics-portfolio/blob/main/Project/Automation/mini-retail-erp-odoo/README.md">
+          <strong>Mini Retail ERP - Odoo</strong>
+        </a>
+      </td>
+      <td>
+        A self-directed Odoo ERP workflow exploration simulating retail order fulfillment by connecting CRM, Sales, and Inventory. Demonstrates business process analysis, ERP workflow understanding, and systems thinking.
+      </td>
+      <td align="center">
+        <a href="https://github.com/Raven-D3v/data-analytics-portfolio/blob/main/Project/Automation/mini-retail-erp-odoo/README.md">
+          <img src="https://github.com/Raven-D3v/data-analytics-portfolio/blob/main/Project/Automation/mini-retail-erp-odoo/src/image.png" height="200"/>
+        </a>
+      </td>
+    </tr>
   </tbody>
 </table>
 
-🔗 **[Explore Automation / Data - Projects & Case Studies](https://github.com/Raven-D3v/data-analytics-portfolio)**
+</details>
 
 ---
 
-## 🛠️ Tech Stack
+## 📊 Business Process Analysis
+<details>
+<summary>Click to Expand</summary>
 
-### 🔹 Data & Analytics
+<table>
+  <thead>
+    <tr>
+      <th>Project</th>
+      <th>Description</th>
+      <th>Preview</th>
+    </tr>
+  </thead>
+  <tbody>
+    <!--Start of Rockstar Games--> 
+    <tr>
+      <td>
+        <a href="https://github.com/Raven-D3v/BA-Raven/tree/main/Project-BA/Case-Studies/001-Rockstar-Games">
+          001 Rockstar Games Analysis
+        </a>
+      </td>
+      <td>
+        <ul>
+          Analyzes Rockstar Games’ business context and models As-Is/To-Be release processes to identify improvement opportunities.<br><br>
+          <em>Note: An independent conceptual case study, not Rockstar Games' actual internal processes.</em>
+        </ul>
+      </td>
+      <td>
+        <a href="https://github.com/Raven-D3v/BA-Raven/tree/main/Project-BA/Case-Studies/001-Rockstar-Games">
+          <img src="https://github.com/Raven-D3v/BA-Raven/blob/main/Project-BA/Case-Studies/001-Rockstar-Games/src/Rockstar-Banner.webp" alt="Rockstar Games Logo" width="500"/>
+        </a>
+      </td>
+    </tr>
+    <!--End of Rockstar Games-->
+  </tbody>
+</table>
+</details>
 
-<p>
-  <img src="https://img.shields.io/badge/Excel-GoogleSheets-34A853?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white"/>
-</p>
-<p>
-  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54"/>
-  <img src="https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black"/>
-  <img src="https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-</p>
+---
 
-### 🔹 Business Analysis & Architecture
+## 🏛️ Enterprise Architecture
+
+<details>
+<summary>Click to Expand</summary>
+
+I create **ArchiMate diagrams that help clients visualize business processes, understand system relationships, and communicate complex enterprise architectures.**
+
+* 💼 **Client Projects:** Explore completed freelance architecture modeling projects.
+* ⭐ **Client Reviews:** Read feedback from clients about project quality, communication, and delivery.
+
+📐 [View Freelance ArchiMate Projects on Fiverr](https://www.fiverr.com/users/ravennn_kr/portfolio?)
+
+⭐ [Read Client Reviews](https://www.fiverr.com/ravennn_kr/do-archimate-architecture-diagram)
+
+<p align="center"> <img src="https://github.com/Raven-D3v/BA-Raven/blob/main/src/Fiverr-Archi-Reviews.png" alt="Archimate Client Reviews - FIverr" width="50%"></p>
+
+</details>
+
+---
+
+## 📈 Data Analytics and Visualization
+
+<details>
+<summary>Click to Expand</summary>
+
+### 🔎 Business Intelligence
+<details>
+<summary>Click to Expand</summary>
+
+<table>
+  <thead>
+    <tr>
+      <th>Project</th>
+      <th>Description</th>
+      <th>Preview</th>
+    </tr>
+  </thead>
+  <tbody>
+    <!--Start of Website Traffic & SEO Baseline Analysis-->
+    <tr>
+      <td><a href="https://github.com/Raven-D3v/data-analytics-portfolio/blob/main/Project/Web-Analytics/Website%20Traffic%20&%20Google%20Search%20Visibility%20Baseline%20Analysis%20(Client)/README.md">Website Traffic & SEO Baseline Analysis</a></td>
+      <td>Sanitized enterprise case study using <b>real client website data</b>, with actionable recommendations for SEO, UX, and content optimization. All sensitive client information anonymized.</td>
+      <td>
+        <a href="https://github.com/Raven-D3v/data-analytics-portfolio/blob/main/Project/Web-Analytics/Website%20Traffic%20&%20Google%20Search%20Visibility%20Baseline%20Analysis%20(Client)/README.md">
+          <img src="https://github.com/Raven-D3v/data-analytics-portfolio/blob/main/Project/Web-Analytics/Website%20Traffic%20%26%20Google%20Search%20Visibility%20Baseline%20Analysis%20(Client)/src/Web%20Analysis%20Report%202026%20-%20SS1.png" height="300"/>
+        </a>
+      </td>
+    </tr>
+    <!--End of Website Traffic & SEO Baseline Analysis-->   
+    <!--Start of Resort Payment Collection Dashboard-->
+    <tr>
+      <td><a href="https://github.com/Raven-D3v/data-analytics-portfolio/tree/main/Project/Excel/Resort%20Payment%20Collection%20-%20Excel%20Dashboard">Resort Payment Collection Dashboard (Excel)</a></td>
+      <td>Client-based project consolidating multiple resort data into a single interactive Excel dashboard. All confidential data removed for public use. Tracks deposits, full payments, and revenue distribution by country.</td>
+      <td><a href="https://github.com/Raven-D3v/data-analytics-portfolio/blob/main/Project/Excel/Resort%20Payment%20Collection%20-%20Excel%20Dashboard/README.md"> <img src="https://github.com/Raven-D3v/data-analytics-portfolio/blob/9ba0d188161f9bfbe6c647792d23beac35afb196/Project/Excel/Resort%20Payment%20Collection%20-%20Excel%20Dashboard/Resort%20Payment%20Collection%20-%20Excel%20Dashboard%20-%20img%20ss%20.png" width="500"/></a></td>
+    </tr>
+    <!--End of Resort Payment Collection Dashboard-->
+    <!--Start of Sales Performance Dashboard-->
+    <tr>
+      <td><a href="https://github.com/Raven-D3v/data-analytics-portfolio/tree/99e71cab9f8c775bfd2c38e8025b9c5185c79d1b/Project/Excel/Sales%20Performance%20Dashboard%20(Excel)">Sales Performance Dashboard (Excel)</a></td>
+      <td>Custom e-commerce dataset used to analyze monthly sales trends, top-performing products, and high-value customers through pivot charts and slicers.</td>
+      <td>
+        <a href="https://github.com/Raven-D3v/data-analytics-portfolio/tree/main/Project/Excel/Sales%20Performance%20Dashboard%20(Excel)">
+          <img src="https://github.com/Raven-D3v/data-analytics-portfolio/blob/495052c1d8669df0d96bcbd080c2274aa2129112/Project/Sales%20Performance%20Dashboard%20(Excel)/sales_dashboard.png" width="500"/>
+        </a>
+      </td>
+    </tr>
+    <!--End of Sales Performance Dashboard-->
+  </tbody>
+</table>
+
+---
+
+</details>
+
+### 🔎 Healthcare Analytics
+
+<details>
+<summary>Click to Expand</summary>
+  
+<table>
+  <thead>
+    <tr>
+      <th>Project</th>
+      <th>Description</th>
+      <th>Preview</th>
+    </tr>
+  </thead>
+  <tbody>
+    <!-- SPARCS SQL Insights: Analyzing 2M+ Hospital Records -->
+    <tr>
+      <td><a href="https://github.com/Raven-D3v/data-analytics-portfolio/blob/main/Project%2FSQL%2FSPARCS%20-%20Hospital%202M%20Dataset%2FREADME.md">SPARCS SQL Insights: Analyzing 2M+ Hospital Records</a></td>
+      <td>SQL-powered analysis of the New York SPARCS dataset (2M+ hospital discharge records), using DuckDB in Google Colab to uncover trends in patient demographics, insurance distribution, hospital efficiency, and revenue insights.</td>
+      <td><img src="https://github.com/Raven-D3v/data-analytics-portfolio/blob/main/Project%2FSQL%2FSPARCS%20-%20Hospital%202M%20Dataset%2FSPARCS-Hospital.png" width="700"/></td>
+    </tr>
+    <!-- Hospital Data Dashboard – v2 (Improved) -->
+     <tr>
+      <td><a href="https://github.com/Raven-D3v/data-analytics-portfolio/blob/941a03dc76cc376cd529a5d3e8d6a454fe693a92/Project/Hospital%20Data%20Dashboard%20(Excel)%20V2%20%E2%80%93%20BETTER%20DASHBOARD!!/README.md">Hospital Data Dashboard – v2 (Improved)</a></td>
+      <td>Upgraded Excel dashboard using real hospital outpatient data (2,570+ rows), redesigned with improved layout, slicers, and storytelling based on expert feedback and real-world application.</td>
+      <td><img src="https://github.com/Raven-D3v/data-analytics-portfolio/blob/495052c1d8669df0d96bcbd080c2274aa2129112/Project/Hospital%20Data%20Dashboard%20(Excel)%20V2%20%E2%80%93%20BETTER%20DASHBOARD!!/dashboard.png" width="500"/></td>
+    </tr>
+    <!-- Hospital Data Dashboard – Freelance v1 -->
+    <tr>
+      <td><a href="Project/Hospital%20Data%20Dashboard%20(Excel)%20%E2%80%93%20First%20Freelance%20Project/README.md">Hospital Data Dashboard – Freelance v1</a></td>
+      <td>First client-based Excel dashboard project analyzing 2,570 rows of hospital data, built with custom branding and focused on patient flow, service types, and waiting time insights.</td>
+      <td><img src="https://github.com/Raven-D3v/data-analytics-portfolio/blob/495052c1d8669df0d96bcbd080c2274aa2129112/Project/Hospital%20Data%20Dashboard%20(Excel)%20%E2%80%93%20First%20Freelance%20Project/hospital_dashboard.png" width="500"/></td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+</details>
+
+### 🔎 Government Analytics
+
+<details>
+<summary>Click to Expand</summary>
+
+<table>
+  <thead>
+    <tr>
+      <th>Project</th>
+      <th>Description</th>
+      <th>Preview</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://github.com/Raven-D3v/data-analytics-portfolio/blob/96a815870add9aa11395cc00858aaee28f5fc22a/Project/Tableau/Philippines%202022%20Presidential%20Election%20-%20Analysis/README.md">Philippines 2022 Presidential Election – TABLEAU INTERACTIVE DASHBOARD</a></td>
+      <td>Interactive Tableau dashboard analyzing the 2022 Philippine presidential election using precinct-level data (105K+ rows), featuring dynamic filters, vote margins, and candidate comparisons for data-driven storytelling.</td>
+      <td><img src="https://github.com/Raven-D3v/data-analytics-portfolio/blob/9842b0f926fe7fabf27e5782f610fbcb70c3cccb/Project/Tableau/Philippines%202022%20Presidential%20Election%20-%20Analysis/Src/PhElect2022-Tableau-dashboard.png" width="700"/></td>
+    </tr>
+  </tbody>
+</table>
+
+</details>
+
+</details>
+
+</details>
+
+---
+
+## 💼 Core Capabilities
+
+<details>
+<summary>Click to Expand</summary>
+
+### 🔹 Business Analysis & Process Modeling
 
 <p>
   <img src="https://img.shields.io/badge/BPMN-Process_Mapping-813cb9?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/ArchiMate-Enterprise_Architecture-813cb9?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Requirements-Business_Analysis-813cb9?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Requirements-Analysis-813cb9?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Workflow-Analysis-813cb9?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Solution-Design-813cb9?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Gap-Analysis-813cb9?style=for-the-badge"/>
 </p>
 
-### 🔹 Automation & Integration
+### 🔹 ERP & Business Systems
+
+<p>
+  <img src="https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&logo=odoo&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Database-Design-336791?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/System-Integration-000000?style=for-the-badge"/>
+</p>
+
+### 🔹 Data Analytics & Decision Support
+
+<p>
+  <img src="https://img.shields.io/badge/Excel-GoogleSheets-34A853?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+</p>
+
+### 🔹 Workflow Automation & Integration
 
 <p>
   <img src="https://img.shields.io/badge/n8n-FF6D5A?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/GAS-GoogleAppsScript-4285F4?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/API-Integration-000000?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Google_Apps_Script-4285F4?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/REST_API-Integration-000000?style=for-the-badge"/>
 </p>
 
-### 🔹 Systems & Development
+### 🔹 Technical & Development Fundamentals
 
 <p>
-  <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E"/>
-  <img src="https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white"/>
-</p>
-<p>
-  <img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/>
+  <img src="https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white"/>
   <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black"/>
 </p>
+
+</details>
 
 ---
 
@@ -243,13 +413,14 @@ Selected projects demonstrating my experience in business solutions, system inte
 
 ## 🤝 Collaboration
 
-I'm open to opportunities involving:
+I'm interested in opportunities involving:
 
-- Business & Process Analysis
-- Process Improvement & Solution Design
-- Data Analytics & Dashboards
+- Business Analysis & Requirements Gathering
+- Business Process Analysis & Improvement
+- Business Intelligence & Data Visualization
+- ERP / Business Systems Analysis
 - Workflow Automation & System Integration
-- Internal Tools & MVP Development
+- Solution Design & Implementation Support
 
 ---
 
