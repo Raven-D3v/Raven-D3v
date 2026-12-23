@@ -154,6 +154,22 @@ Selected projects demonstrating my experience in business solutions, system inte
         </a>
       </td>
     </tr>
+    <!-- Delivery Exception Manager - Odoo -->
+    <tr>
+      <td align="center">
+        <a href="https://github.com/Raven-D3v/odoo-delivery-exception-manager/blob/main/README.md">
+          <strong>Delivery Exception Manager - Odoo</strong>
+        </a>
+      </td>
+      <td>
+        A custom Odoo module for tracking delivery problems, assigning responsibilities, managing priorities, and documenting resolutions. Demonstrates Python-based ERP customization, business rules, and workflow management.
+      </td>
+      <td align="center">
+        <a href="https://github.com/Raven-D3v/odoo-delivery-exception-manager/blob/main/README.md">
+          <img src="https://github.com/Raven-D3v/odoo-delivery-exception-manager/blob/main/src/image.png" height="200"/>
+        </a>
+      </td>
+    </tr>
   </tbody>
 </table>
 
